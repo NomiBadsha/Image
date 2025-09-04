@@ -1,0 +1,2 @@
+{{ product.featured_image | img_url: '300x300' | img_tag: product.title, 'my-custom-class' }}
+/* This is for image creation */
